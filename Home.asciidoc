@@ -1,5 +1,5 @@
 Welcome to the https://github.com/Cristie/LiveSDK-for-Windows[LiveSDK-for-Windows] Wiki.
 
-I am NOT a Microsoft Partner.
+https://developer.microsoft.com/en-us/windows[Cristie on Windows Dev Center]
 
 Copyright(c)Christine Sindelar. All Rights Reserved.
